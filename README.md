@@ -26,7 +26,6 @@ class:      Engineer (Pythonist)
 weapon:     Python 🐍
 ship:       Proxmox homelab
 status:     on a mission
-passion:    small games in PyGame
 ```
 
 ## 🛰️ Missions
